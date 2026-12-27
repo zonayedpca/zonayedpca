@@ -1,7 +1,7 @@
 
 # Hey, I'm Zonayed! 👋
 
-**Software Engineer · Product Systems Engineer**
+**Software Engineer · Full-stack Product Engineer**
 
 Thoughtful interfaces. Reliable systems. Automation & Applied AI.
 
